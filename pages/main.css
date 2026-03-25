@@ -1,0 +1,122 @@
+body {
+    background-image: url('../img/tour.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #f5f5f5;
+}
+
+a:link, a:visited {
+    color:#ff6f61;
+    background-color: transparent;
+}
+
+.topnav {
+    background-color: #333;
+    overflow: hidden;
+    margin: 0;
+}
+
+
+.topnav a {
+    float: left;
+    color: #f5f5f5;
+    text-align: center;
+    padding: 16px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+
+.topnav a:hover {
+    background-color: #555;
+    color: #ff6f61;
+}
+
+
+.topnav a.accueil {
+    background-color: #ff6f61;
+    color: white;
+}
+.topnav a.active {
+    text-decoration: underline;
+}
+
+.body {
+    padding: 30px 10px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.body p, ul {
+    color: #f5f5f5;
+}
+
+h1, h2 {
+    color: #ff6f61;
+    font-weight: 200;
+}
+
+h1 {
+    text-decoration: underline solid #ff6f61;
+}
+
+table, th, td {
+    border: 2px solid #555;
+    border-collapse: collapse;
+    background-color: #444;
+    font-weight: 200;
+}
+
+th {
+    background-color: #ff6f61;
+    color: #f5f5f5;
+    padding: 10px;
+}
+
+td {
+    padding: 5px;
+}
+
+figcaption {
+    color: #f5f5f5;
+}
+
+.flexible {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+@media screen and (min-width: 600px) {
+    .flexible > div {
+        width: 48%;
+    }
+}
+
+.flexible > div p {
+    margin-left: 20px;
+}
+
+.flexible > table tr td p {
+    color: #f5f5f5;
+}
+
+.image-collage {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.image-collage img {
+    width: 50%;
+    height: auto;
+    border-radius: 5px;
+}
